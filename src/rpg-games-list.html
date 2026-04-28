@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>RPG Games - PixelPlay</title>
+  <link rel="stylesheet" href="rpg.css">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+
+<body>
+
+<div class="container my-5">
+  <h1 class="text-center text-info mb-5">🧙 RPG Games</h1>
+
+  <div class="row g-4">
+
+    <!-- Game 1 -->
+    <div class="col-md-6">
+      <div class="card game-card">
+        <img src="https://i.guim.co.uk/img/static/sys-images/Guardian/Pix/pictures/2015/5/13/1431520130189/8bfad8ae-5a24-4617-988e-ccafee83324f-1020x612.jpeg?width=700&quality=85&auto=format&fit=max&s=8a7d3e78ea1329d9442f2b175bc7eb14" class="card-img-top">
+        <div class="card-body">
+          <h5>The Witcher 3</h5>
+          <p>Story-driven RPG with an immersive open world.</p>
+          <p>💾 Size: 50GB</p>
+          <p>
+            <span class="text-danger text-decoration-line-through">₹1999</span>
+            <span class="text-success fw-bold ms-2">₹999</span>
+          </p>
+          <div class="d-flex gap-2">
+            <button class="btn btn-primary w-50">Buy Now</button>
+            <button class="btn btn-outline-light w-50"onclick="addToCart('The Witcher 3', 999)"> Add to Cart </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Game 2 -->
+    <div class="col-md-6">
+      <div class="card game-card">
+        <img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1245620/page_bg_raw.jpg?t=1767883716" class="card-img-top">
+        <div class="card-body">
+          <h5>Elden Ring</h5>
+          <p>Dark fantasy RPG with challenging gameplay.</p>
+          <p>💾 Size: 60GB</p>
+          <p>
+            <span class="text-danger text-decoration-line-through">₹3999</span>
+            <span class="text-success">₹2499</span>
+          </p>
+          <div class="d-flex gap-2">
+            <button class="btn btn-primary w-50">Buy Now</button>
+            <button class="btn btn-outline-light w-50"onclick="addToCart('Elden Ring', 2499)"> Add to Cart </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Game 3 -->
+    <div class="col-md-6">
+      <div class="card game-card">
+        <img src="https://cdn.mos.cms.futurecdn.net/GsrnzbomyLPdWUmtMgSA48.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5>Skyrim</h5>
+          <p>Classic RPG with dragons, magic, and quests.</p>
+          <p>💾 Size: 30GB</p>
+          <p>
+            <span class="text-danger text-decoration-line-through">₹1499</span>
+            <span class="text-success">₹799</span>
+          </p>
+          <div class="d-flex gap-2">
+            <button class="btn btn-primary w-50">Buy Now</button>
+            <button class="btn btn-outline-light w-50"onclick="addToCart('Skyrim', 799)"> Add to Cart </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Game 4 -->
+    <div class="col-md-6">
+      <div class="card game-card">
+        <img src="https://www.cyberpowersystem.co.uk/blog/w/wp-content/uploads/2025/08/cyberpunk.jpg" class="card-img-top">
+        <div class="card-body">
+          <h5>Cyberpunk 2077</h5>
+          <p>Futuristic RPG with open-world exploration.</p>
+          <p>💾 Size: 70GB</p>
+          <p>
+            <span class="text-danger text-decoration-line-through">₹3499</span>
+            <span class="text-success">₹1999</span>
+          </p>
+          <div class="d-flex gap-2">
+            <button class="btn btn-primary w-50">Buy Now</button>
+            <button class="btn btn-outline-light w-50"onclick="addToCart('Cyberpunk 2077', 1999)"> Add to Cart </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Game 5 -->
+    <div class="col-md-6">
+      <div class="card game-card">
+        <img src="https://i.ytimg.com/vi/0jIsstbwdL8/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLD_ni4KFIyJPmW6iHe33Iu87BhWeQ" class="card-img-top">
+        <div class="card-body">
+          <h5>Final Fantasy XV</h5>
+          <p>Epic RPG journey with stunning visuals.</p>
+          <p>💾 Size: 80GB</p>
+          <p>
+            <span class="text-danger text-decoration-line-through">₹2999</span>
+            <span class="text-success">₹1799</span>
+          </p>
+          <div class="d-flex gap-2">
+            <button class="btn btn-primary w-50">Buy Now</button>
+            <button class="btn btn-outline-light w-50"onclick="addToCart('Final Fantasy XV', 1799)"> Add to Cart </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
